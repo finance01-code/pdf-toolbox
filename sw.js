@@ -1,6 +1,6 @@
 // 自動產生。內容更新時 VERSION 會改變，瀏覽器會在背景下載新版，
 // 等所有視窗關閉後下次開啟才換版，不會打斷正在編輯的文件。
-const VERSION = 'pdf-toolbox-0ac3caf98220';
+const VERSION = 'pdf-toolbox-e8226551a23e';
 const FILES = [
  "./",
  "data/ocr-chi_tra.js",
@@ -114,6 +114,9 @@ const FILES = [
  "fonts/files/noto-sans-tc-latin-wght-normal.woff2",
  "fonts/files/noto-sans-tc-vietnamese-wght-normal.woff2",
  "fonts/noto-sans-tc.css",
+ "icons/file-pdf-256.png",
+ "icons/file-pdf-32.png",
+ "icons/file-pdf-48.png",
  "icons/icon-192.png",
  "icons/icon-512.png",
  "icons/icon-maskable-512.png",
