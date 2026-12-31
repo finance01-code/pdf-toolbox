@@ -1,6 +1,6 @@
 // 自動產生。內容更新時 VERSION 會改變，瀏覽器會在背景下載新版，
 // 等所有視窗關閉後下次開啟才換版，不會打斷正在編輯的文件。
-const VERSION = 'pdf-toolbox-db8e71047004';
+const VERSION = 'pdf-toolbox-a9471579bea2';
 const FILES = [
  "./",
  "data/ocr-chi_tra.js",
